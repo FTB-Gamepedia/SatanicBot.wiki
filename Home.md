@@ -35,3 +35,7 @@ The wunderground hash contains information regarding the bot's weather commands.
 The github array contains information regarding the bot's GitHub commands. Each array contains a hash of the following values:
 * channel `String`: The channel to allow for the issue number linking feature.
 * repo `String`: The full repository name `username/repository`.
+
+## pastee
+The Pastee hash contains information regarding the $categorymembers command, and possibly others which utilize Pastee. It has the following pairs:
+* api_key `String`: The Pastee API key.
